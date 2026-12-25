@@ -33,6 +33,7 @@ translations:
 
 <div class="card-grid">
   <a class="card" href="/en/cases/zuckerberg-letter/"><span class="kicker">US · Platform censorship</span><span class="card-title">Zuckerberg's letter: the White House pressured Facebook</span><p class="card-desc">"I believe the government pressure was wrong." The FBI warning on the Hunter Biden story.</p><span class="card-meta">Letter 26.08.2024</span></a>
+  <a class="card" href="/en/cases/palantir-global-map/"><span class="kicker">Global · Palantir series</span><span class="card-title">Palantir: the global map — 68 verified cases</span><p class="card-desc">Six parts: the ICE deportation machine, the Maven spiral ($15.28B), European police, the NHS £570M money pit, the Israel partnership, corporate (1.4% tax). Contracts, courts, regulators — not press chatter.</p><span class="card-meta">Series 2026 · 33× PRIMÄR</span></a>
 </div>
 
 ## France
