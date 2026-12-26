@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Country</span> USA (ICE/DHS) <span class="tag">Topic</span> Migration, surveillance <span class="tag red">Status</span> Contracts in force</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-ice.png" alt="Illustration: corridor of case files with fence shadows" /></p>
+
 ## Summary
 
 Between 2014 and 2026 ICE built a seamless case-management stack with Palantir: ICM (case files), FALCON/RAVEn (raid planning), ImmigrationOS (self-deportation). Evidence: contracts (USAspending, SAM.gov), FOIA suits, court filings, the DHS inventory. USAspending verifies 12 ICE awards worth roughly $450.1M.

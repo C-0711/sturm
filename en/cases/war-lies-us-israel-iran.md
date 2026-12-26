@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> USA, Israel, Iran <span class="tag">Topic</span> Nuclear program, war propaganda <span class="tag red">Status</span> Tensions continue</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-us-israel-iran.png" alt="Illustration: missile arcs between mirrored bunkers" /></p>
+
 ## Method
 
 PRIMÄR (IAEA reports, courts, agency testimony) > WATCHDOG (Airwars, Snopes/France24-Observers) > HINWEIS (press, leaked assessments — labelled). Leaked assessments are hints, not proof; undercounted casualties are lies when they stand against verified ledgers.

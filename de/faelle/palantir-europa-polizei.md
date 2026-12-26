@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> EU, DE, NL, UK, DK, SE, FR, NO <span class="tag">Thema</span> Polizei, Geheimdienste <span class="tag red">Status</span> teils eingestellt, teils in Kraft</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-europa.png" alt="Illustration: Lupe über geschwärzten Akten, EU-Sterne" /></p>
+
 ## Kurzfassung
 
 Acht Länder, ein Muster: Europol (Gotham ab 2016, EDPS-Löschbeschluss 2021), NL (Gericht erzwang Freigabe 2024, AP-Verweigerung 2025), DE (Sachsen-Anhalt-Ausstieg 2026, Bundestagsdrucksachen 21/4599 + 21/5119, BW-Petition), UK (MOPAC-Stopp, High-Court-Vergleich 2026, GMP-FOI), DK (Konsulentenzugriff), SE (geheime Adaption), FR (DGSI seit 2015, Ersatz 2026), NO (Verlängerung bis 2030).

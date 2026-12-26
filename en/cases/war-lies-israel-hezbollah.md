@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Israel, Gaza, Lebanon <span class="tag">Topic</span> War propaganda, disinformation <span class="tag red">Status</span> Ceasefire fragile</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-israel-hezbollah.png" alt="Illustration: scale with burning documents on both plates" /></p>
+
 ## Method
 
 PRIMÄR (IPC/UN systems, court and indictment documents) > WATCHDOG (HRW, Airwars, CPJ) > HINWEIS (press analyses, labelled). An indictment is not a verdict; a 'no credible evidence' is not proof of the opposite. Where evidence is thin, it says so.

@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Firma</span> Palantir Technologies <span class="tag">Thema</span> Überwachung, Militär, Verwaltung <span class="tag red">Status</span> Serie live</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-map.png" alt="Illustration: vernetzte Weltkarte mit Überwachungsknoten" /></p>
+
 ## Die sechs Teile
 
 1. [USA: Die Abschiebe-Maschine](/de/faelle/palantir-ice-abschiebemaschine/) — ICE/CBP/DHS: ICM, FALCON/RAVEn, ImmigrationOS, Medicaid-Feeds für 79 Mio Menschen, $1-Mrd-DHS-Rahmenvertrag.

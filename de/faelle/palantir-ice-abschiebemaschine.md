@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Land</span> USA (ICE/DHS) <span class="tag">Thema</span> Migration, Überwachung <span class="tag red">Status</span> Verträge in Kraft</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-ice.png" alt="Illustration: Aktenkorridor mit Gitter-Schatten" /></p>
+
 ## Kurzfassung
 
 Zwischen 2014 und 2026 baute ICE mit Palantir ein lückenloses Fallmanagement für Abschiebungen: ICM (Fallakte), FALCON/RAVEn (Razzia-Planung), ImmigrationOS (Selbst-Deportation). Belege: Verträge (USAspending, SAM.gov), FOIA-Klagen, Gerichtsfilings, DHS-Inventar. USAspending bestätigt 12 ICE-Aufträge mit rund $450,1 Mio.

@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Level</span> USA, NATO <span class="tag">Topic</span> Military, AI targeting <span class="tag red">Status</span> Contracts in force</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-maven.png" alt="Illustration: drone formation with targeting reticle horizon" /></p>
+
 ## Summary
 
 The spiral: 2016 court ruling → sole supplier 2023 → $480M (2024) → $99.8M for all five branches → +$795M (2025) → 'Program of Record' (2026) → $10B Army enterprise agreement. Around it: TITAN ($178.4M), Navy ($919.78M + $448M Ship OS), NATO Maven, the Israel partnership (01/2024), Ukraine operations ('most of the targeting', Karp).

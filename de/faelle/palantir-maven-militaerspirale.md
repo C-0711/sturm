@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Ebene</span> USA, NATO <span class="tag">Thema</span> Militär, KI-Zielerfassung <span class="tag red">Status</span> Verträge in Kraft</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-maven.png" alt="Illustration: Drohnenformation mit Zielfernrohr-Horizont" /></p>
+
 ## Kurzfassung
 
 Die Spirale: Gerichtsurteil 2016 → Sole-Supplier 2023 → $480 Mio (2024) → $99,8 Mio für alle Teilstreitkräfte → +$795 Mio (2025) → „“ (2026) → Army-Enterprise-Agreement $10 Mrd. Daneben: TITAN ($178,4 Mio), Navy ($919,78 Mio + $448 Mio Ship OS), NATO-Maven, Israel-Partnerschaft (01/2024), Ukraine-Einsatz („“, Karp).

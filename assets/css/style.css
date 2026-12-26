@@ -262,3 +262,9 @@ figure.evidence figcaption .inv-id {
 @media (max-width:720px){
   .inventory { grid-template-columns: 1fr 1fr; }
 }
+
+
+/* Serie-Hero-Bilder (illustrativ, generiert) */
+.hero-img { margin: 1.25rem 0 0; }
+.hero-img img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.hero-img + p, .meta-line + .hero-img { margin-top: 1.25rem; }

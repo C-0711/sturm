@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> USA, Israel, Iran <span class="tag">Thema</span> Nuklearprogramm, Kriegspropaganda <span class="tag red">Status</span> Spannungen fort</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-us-israel-iran.png" alt="Illustration: Raketenbögen zwischen gespiegelten Bunkern" /></p>
+
 ## Methodik
 
 PRIMÄR (IAEA-Reports, Gerichte, Behördentestimonies) > WATCHDOG (Airwars, Snopes/France24-Observers) > HINWEIS (Presse, geleakte Assessments — gelabelt). Geleakte Assessments sind Hinweise, keine Beweise; untertretende Opferzahlen sind Lügen, wenn sie gegen verifizierte Bilanzen stehen.

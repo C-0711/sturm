@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> UK, GR, US, DE <span class="tag">Topic</span> Health data <span class="tag red">Status</span> NHS contract extended to 2029</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-gesundheit.png" alt="Illustration: hospital corridor with server silhouette" /></p>
+
 ## Summary
 
 The arc: Greece free without a DPIA (HDPA rebuke 43/2022), Hesse free in the crisis task force (backed out, LT-Drs 20/5276), HHS Protect ($17.4M, CDC bypass), Tiberius/CDC ($443M bundled), UK Covid-Data-Store (£1 no-bid → £23.5M), FDP (£182.2M fixed / £330M projected), OSR rebuke (benefits without causality), NAO (£570M, ~3.5×, extended to 2029), BMA boycott + 44,000+ objections.

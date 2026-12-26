@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Germany <span class="tag">Topic</span> Surveillance, justice, corruption, health <span class="tag red">Status</span> Register live</div>
 
+<p class="hero-img"><img src="/assets/img/serie/skandalregister.png" alt="Illustration: file cabinet with Germany outline" /></p>
+
 ## 1. Surveillance & wiretapping scandals (8)
 
 | Date | Region | Case (condensed) | Class |

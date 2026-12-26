@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Israel, Gaza, Ukraine, USA <span class="tag">Topic</span> War, AI targeting <span class="tag red">Status</span> Partnership active</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-kriege.png" alt="Illustration: shattered devices on concrete, smoke on horizon" /></p>
+
 ## Summary
 
 Evidence split by class: PRIMÄR are contracts and self-statements (IMoD partnership via Bloomberg reprint on palantir.com, TITAN via army.mil, NATO via ncia.nato.int, Palantir's denial letter 04/2025, SEC DEF 14A 04/2026, the US-Army photo of a Maven monitor in the Gaza coordination center). HINWEIS are war reporting (The Nation/Bamford, the pager operation). UN report A/HRC/59/23 and Amnesty's Sept 2025 shortlist form the watchdog layer.

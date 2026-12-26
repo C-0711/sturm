@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Ukraine, Russia <span class="tag">Topic</span> War propaganda, disinformation <span class="tag red">Status</span> War ongoing</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-ukraine-russia.png" alt="Illustration: two cracked mirrors, distorted echoes" /></p>
+
 ## Method
 
 Every lie needs: (1) who said it, (2) the refutation, (3) a source in the hierarchy PRIMÄR (courts, UN, ICJ, ICC, Federal Prosecutor) > WATCHDOG (Mediazona/BBC count) > HINWEIS (press analyses, labelled). An indictment is not a verdict — stated on every such case. What cannot be proven (e.g. responsibility for Olenivka) is not called a lie here; it stays an open question.

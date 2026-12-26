@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> UK, GR, US, DE <span class="tag">Thema</span> Gesundheitsdaten <span class="tag red">Status</span> NHS-Vertrag verlängert bis 2029</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-gesundheit.png" alt="Illustration: Krankenhauskorridor mit Server-Silhouette" /></p>
+
 ## Kurzfassung
 
 Der Bogen: Griechenland gratis ohne DSFA (HDPA-Rüge 43/2022), Hessen gratis im Krisenstab (Verzicht, LT-Drs 20/5276), HHS Protect ($17,4 Mio, CDC-Umgehung), Tiberius/CDC ($443 Mio gebündelt), UK Covid-Store (1 £ no-bid → £23,5 Mio), FDP (£182,2 Mio fix / £330 Mio Prognose), OSR-Rüge (Nutzen ohne Kausalität), NAO (£570 Mio, ~3,5×, Verlängerung bis 2029), BMA-Boykott + >44.000 Widersprüche.

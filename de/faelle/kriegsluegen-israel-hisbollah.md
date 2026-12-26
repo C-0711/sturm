@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Israel, Gaza, Libanon <span class="tag">Thema</span> Kriegspropaganda, Desinformation <span class="tag red">Status</span> Waffenruhe fragil</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-israel-hezbollah.png" alt="Illustration: Waage mit brennenden Dokumenten auf beiden Platten" /></p>
+
 ## Methodik
 
 PRIMÄR (IPC/UN-Systeme, Gerichts- und Anklagedokumente) > WATCHDOG (HRW, Airwars, CPJ) > HINWEIS (Presse-Analysen, gelabelt). Eine Anklage ist kein Urteil; ein „no credible evidence" ist kein Gegenbeweis des Gegenteils. Wo die Beleglage dünn ist, steht das im Text.

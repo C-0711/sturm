@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Israel, Gaza, Ukraine, USA <span class="tag">Thema</span> Krieg, KI-Zielerfassung <span class="tag red">Status</span> Partnerschaft aktiv</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-kriege.png" alt="Illustration: zerbrochene Geräte auf Beton, Rauch am Horizont" /></p>
+
 ## Kurzfassung
 
 Beleglage getrennt nach Klasse: PRIMÄR sind Verträge und Eigenaussagen (IMoD-Partnerschaft via Bloomberg-Reprint auf palantir.com, TITAN via army.mil, NATO via ncia.nato.int, Palantirs Dementi-Brief 04/2025, SEC-DEF 14A 04/2026, US-Army-Foto mit Maven-Monitor im Gaza-Koordinationszentrum). HINWEIS sind Kriegs-Berichte (The Nation/Bamford, Pager-Operation). UN-Bericht A/HRC/59/23 und Amnesty-Shortlist 09/2025 als Watchdog-Ebene.

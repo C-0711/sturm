@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Level</span> USA, UK, EU <span class="tag">Topic</span> Procurement, taxes, lobbying <span class="tag red">Status</span> ongoing</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-corporate.png" alt="Illustration: server tower casting shadow over government buildings" /></p>
+
 ## Summary
 
 Core numbers (script-verified): FY2025 10-K — ETR 1.4%, $0 US federal tax. Army Enterprise Agreement $10B (75 contracts). DHS BPA $1B. Lobbying $2.4M → ~$6.1M (2020→2025) in parallel with ~$145M ICE obligations. UK: £1.5B partnership + £240.6M MoD direct award. The German landmark: BVerfG 1 BvR 1547/19 (16.02.2023).

@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> EU, DE, NL, UK, DK, SE, FR, NO <span class="tag">Topic</span> Police, intelligence <span class="tag red">Status</span> partly terminated, partly live</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-europa.png" alt="Illustration: magnifier over redacted files, EU stars" /></p>
+
 ## Summary
 
 Eight countries, one pattern: Europol (Gotham from 2016, EDPS deletion order 2021), NL (court-forced disclosure 2024, AP refusal 2025), DE (Saxony-Anhalt exit 2026, BT-Drs 21/4599 + 21/5119, BW petition), UK (MOPAC stop, High Court settlement 2026, GMP FOI), DK (consultant access), SE (secret adaptation), FR (DGSI since 2015, replacement 2026), NO (extension to 2030).

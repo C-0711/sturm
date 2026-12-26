@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Deutschland <span class="tag">Thema</span> Überwachung, Justiz, Korruption, Gesundheit <span class="tag red">Status</span> Register live</div>
 
+<p class="hero-img"><img src="/assets/img/serie/skandalregister.png" alt="Illustration: Aktenschrank vor Deutschland-Umriss" /></p>
+
 ## Methodik
 
 PRIMÄR (Gerichte, Behörden, Drucksachen, Prüfberichte) &gt; WATCHDOG &gt; HINWEIS (Presse, gelabelt). Ein Skandal ist hier ein dokumentierter Fall mit Beleg — kein Verdacht ohne Akte. Wo Verfahren ausgingen (Freispruch, Einstellung), steht der Ausgang im Falltext.

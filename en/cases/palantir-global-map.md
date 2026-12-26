@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Company</span> Palantir Technologies <span class="tag">Topic</span> Surveillance, military, government <span class="tag red">Status</span> Series live</div>
 
+<p class="hero-img"><img src="/assets/img/serie/palantir-map.png" alt="Illustration: dotted world map with surveillance nodes" /></p>
+
 ## The six parts
 
 1. [USA: the deportation machine](/en/cases/palantir-ice-deportation-machine/) — ICE/CBP/DHS: ICM, FALCON/RAVEn, ImmigrationOS, Medicaid feeds for 79 million people, the $1B DHS framework.

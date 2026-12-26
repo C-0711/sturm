@@ -12,6 +12,8 @@ translations:
 
 <div class="meta-line"><span class="tag">Region</span> Ukraine, Russland <span class="tag">Thema</span> Kriegspropaganda, Desinformation <span class="tag red">Status</span> Krieg läuft</div>
 
+<p class="hero-img"><img src="/assets/img/serie/war-lies-ukraine-russia.png" alt="Illustration: zwei rissige Spiegel, verzerrte Echos" /></p>
+
 ## Methodik
 
 Jede Lüge braucht: (1) wer sie sagte, (2) die Widerlegung, (3) eine Quelle nach der Hierarchie PRIMÄR (Gerichte, UN, IGH, ICC, Generalbundesanwalt) > WATCHDOG (Mediazona/BBC-Zählung) > HINWEIS (Presse-Analysen, gelabelt). Eine Anklage ist kein Urteil — das steht bei jedem Fall dabei. Was nicht belegbar ist (etwa die Verantwortung für Olenivka), führen wir nicht als Lüge, sondern als offene Frage.
